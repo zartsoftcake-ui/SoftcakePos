@@ -1,0 +1,6 @@
+{
+  "name": "จุดขายหน้าร้าน — เครื่องบันทึกการขาย",
+  "description": "ระบบเครื่องบันทึกการขายหน้าร้าน (POS) คิดเงิน คำนวณเงินทอน พิมพ์ใบเสร็จ จัดการสต็อกสินค้า และสรุปยอดขายรายวัน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
